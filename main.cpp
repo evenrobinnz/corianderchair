@@ -42,10 +42,23 @@ void sum_squares() {
     (void)acc;
 }
 
+void factorial_sum() {
+    int acc = 0;
+    int fact = 1;
+    for (int i = 1; i <= 6; ++i) { fact *= i; acc += fact; }
+    (void)acc;
+}
+
+void sum_pair() {
+    int left = 3;
+    int right = 9;
+    int total = left + right;
+    (void)total;
+}
+
 extern "C" int vivid_compass();
-extern "C" void bright_hollow();
-extern "C" void subtle_quartz();
-extern "C" void lucid_thicket();
+extern "C" void golden_beacon();
+extern "C" void eager_crescent();
 
 int main() {
     midpoint_value();
@@ -54,8 +67,9 @@ int main() {
     shift_right();
     bit_flip();
     sum_squares();
-    bright_hollow();
-    subtle_quartz();
-    lucid_thicket();
+    factorial_sum();
+    sum_pair();
+    golden_beacon();
+    eager_crescent();
     return vivid_compass();
 }
