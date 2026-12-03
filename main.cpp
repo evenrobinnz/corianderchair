@@ -56,9 +56,26 @@ void sum_pair() {
     (void)total;
 }
 
+void count_spaces() {
+    std::string text = "a b  c   d";
+    int spaces = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == ' ') spaces += 1;
+    }
+    (void)spaces;
+}
+
+void count_multiples() {
+    int count = 0;
+    for (int i = 1; i <= 100; ++i) {
+        if (i % 7 == 0) count += 1;
+    }
+    (void)count;
+}
+
 extern "C" int vivid_compass();
-extern "C" void golden_beacon();
-extern "C" void eager_crescent();
+extern "C" void clever_grove();
+extern "C" void cobalt_fjord();
 
 int main() {
     midpoint_value();
@@ -69,7 +86,9 @@ int main() {
     sum_squares();
     factorial_sum();
     sum_pair();
-    golden_beacon();
-    eager_crescent();
+    count_spaces();
+    count_multiples();
+    clever_grove();
+    cobalt_fjord();
     return vivid_compass();
 }
