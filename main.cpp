@@ -30,18 +30,32 @@ void shift_right() {
     (void)shifted;
 }
 
+void bit_flip() {
+    unsigned int n = 0b1100u;
+    unsigned int flipped = n ^ 0b1111u;
+    (void)flipped;
+}
+
+void sum_squares() {
+    int acc = 0;
+    for (int i = -5; i <= 5; ++i) acc += i * i;
+    (void)acc;
+}
+
 extern "C" int vivid_compass();
-extern "C" void brisk_canyon();
-extern "C" void serene_boulder();
-extern "C" void lucid_fjord();
+extern "C" void bright_hollow();
+extern "C" void subtle_quartz();
+extern "C" void lucid_thicket();
 
 int main() {
     midpoint_value();
     divisor_count();
     sum_odds();
     shift_right();
-    brisk_canyon();
-    serene_boulder();
-    lucid_fjord();
+    bit_flip();
+    sum_squares();
+    bright_hollow();
+    subtle_quartz();
+    lucid_thicket();
     return vivid_compass();
 }
